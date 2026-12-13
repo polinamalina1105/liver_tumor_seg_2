@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local data and generated archive
+/server/data/
+/server/data_temp/drafts/
+/server/data_temp/**
+/server/server.tar.gz
+*.pth

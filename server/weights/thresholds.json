@@ -1,0 +1,14 @@
+{
+  "resnet50_fold1": 0.8,
+  "resnet50_fold2": 0.1,
+  "resnet50_fold3": 0.35,
+  "efficientnetb4_fold1": 0.1,
+  "efficientnetb4_fold2": 0.35,
+  "efficientnetb4_fold3": 0.1,
+  "densenet201_fold1": 0.2,
+  "densenet201_fold2": 0.35,
+  "densenet201_fold3": 0.1,
+  "convnextv2nano_fold1": 0.1,
+  "convnextv2nano_fold2": 0.4,
+  "convnextv2nano_fold3": 0.1
+}
