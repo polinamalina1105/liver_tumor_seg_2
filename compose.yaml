@@ -3,6 +3,7 @@ services:
     build:
       context: .
       dockerfile: server/Dockerfile
+    gpus: all
     ports:
       - "8000:8000"
     volumes:
